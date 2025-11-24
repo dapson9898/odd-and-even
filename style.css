@@ -1,0 +1,44 @@
+div{
+            width: 500px;
+            min-height: 400px;
+            margin: 50px auto;
+            display: flex;
+            flex-direction: column;
+            box-shadow: 2px 2px 2px gray;
+            padding: 20px 15px;
+            gap: 20px;
+            border-radius: 5px;
+            background-color: yellowgreen;
+        }
+        h1{
+            text-align: center;
+        }
+        input{
+            height: 50px;
+            font-size: 28px;
+            border-radius: 5px;
+            padding: 0 10px;
+            color: black;
+            outline: purple;
+        }
+        button{
+            color: yellow;
+            height: 50px;
+            border-radius: 5px;
+            font-size: 28px;
+            background-color: purple;
+            border: none;
+        }
+        p{
+            font-size: 28px;
+            font-weight: bold;
+        }
+        a{
+            color: purple;
+            font-size: 24px;
+            text-decoration: none;
+        }
+        a:hover{
+            cursor: pointer;
+            text-decoration: underline;
+        }
